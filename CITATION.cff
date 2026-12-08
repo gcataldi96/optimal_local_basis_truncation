@@ -1,0 +1,59 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated paper and software metadata below."
+title: "Data and code for \"Optimal local basis truncation of lattice quantum many-body systems\""
+type: software
+version: "1.0.0"
+date-released: 2026-12-08
+authors:
+  - family-names: "Majcen"
+    given-names: "Peter"
+    orcid: "https://orcid.org/0009-0009-7020-7246"
+    affiliation: "Dipartimento di Fisica e Astronomia \"G. Galilei\", Università di Padova; Padua Quantum Technologies Research Center, Università degli Studi di Padova; INFN, Sezione di Padova"
+  - family-names: "Cataldi"
+    given-names: "Giovanni"
+    orcid: "https://orcid.org/0000-0002-9073-8978"
+    affiliation: "Dipartimento di Fisica e Astronomia \"G. Galilei\", Università di Padova; Padua Quantum Technologies Research Center, Università degli Studi di Padova; INFN, Sezione di Padova; Max Planck Institute of Quantum Optics; Munich Center for Quantum Science and Technology (MCQST)"
+  - family-names: "Silvi"
+    given-names: "Pietro"
+    orcid: "https://orcid.org/0000-0001-5279-7064"
+    affiliation: "Dipartimento di Fisica e Astronomia \"G. Galilei\", Università di Padova; Padua Quantum Technologies Research Center, Università degli Studi di Padova; INFN, Sezione di Padova"
+  - family-names: "Montangero"
+    given-names: "Simone"
+    orcid: "https://orcid.org/0000-0002-8882-2169"
+    affiliation: "Dipartimento di Fisica e Astronomia \"G. Galilei\", Università di Padova; Padua Quantum Technologies Research Center, Università degli Studi di Padova; INFN, Sezione di Padova"
+license: "Apache-2.0"
+repository-code: "https://github.com/gcataldi96/optimal_local_basis_truncation"
+url: "https://github.com/gcataldi96/optimal_local_basis_truncation"
+keywords:
+  - "local basis optimization"
+  - "reduced density matrix"
+  - "tensor networks"
+  - "lattice gauge theories"
+  - "scalar field theories"
+  - "quantum simulation"
+abstract: "Repository containing the datasets and plotting scripts used to reproduce the figures for the paper \"Optimal local basis truncation of lattice quantum many-body systems\"."
+preferred-citation:
+  type: article
+  title: "Optimal local basis truncation of lattice quantum many-body systems"
+  authors:
+    - family-names: "Majcen"
+      given-names: "Peter"
+      orcid: "https://orcid.org/0009-0009-7020-7246"
+      affiliation: "Dipartimento di Fisica e Astronomia \"G. Galilei\", Università di Padova; Padua Quantum Technologies Research Center, Università degli Studi di Padova; INFN, Sezione di Padova"
+    - family-names: "Cataldi"
+      given-names: "Giovanni"
+      orcid: "https://orcid.org/0000-0002-9073-8978"
+      affiliation: "Dipartimento di Fisica e Astronomia \"G. Galilei\", Università di Padova; Padua Quantum Technologies Research Center, Università degli Studi di Padova; INFN, Sezione di Padova; Max Planck Institute of Quantum Optics; Munich Center for Quantum Science and Technology (MCQST)"
+    - family-names: "Silvi"
+      given-names: "Pietro"
+      orcid: "https://orcid.org/0000-0001-5279-7064"
+      affiliation: "Dipartimento di Fisica e Astronomia \"G. Galilei\", Università di Padova; Padua Quantum Technologies Research Center, Università degli Studi di Padova; INFN, Sezione di Padova"
+    - family-names: "Montangero"
+      given-names: "Simone"
+      orcid: "https://orcid.org/0000-0002-8882-2169"
+      affiliation: "Dipartimento di Fisica e Astronomia \"G. Galilei\", Università di Padova; Padua Quantum Technologies Research Center, Università degli Studi di Padova; INFN, Sezione di Padova"
+  journal: "Communications Physics"
+  year: 2026
+  identifiers:
+    - type: other
+      value: "arXiv:2509.17975"

@@ -1,0 +1,29 @@
+{
+  "title": "Data and code for \"Optimal local basis truncation of lattice quantum many-body systems\"",
+  "description": "Datasets and Python plotting scripts used to reproduce the figures for the paper \"Optimal local basis truncation of lattice quantum many-body systems\" (Communications Physics). The repository contains canonical NumPy .npz data files together with the script required to regenerate Figs. 2-7 and Table I of the paper.",
+  "creators": [
+    {"name": "Majcen, Peter", "affiliation": "Dipartimento di Fisica e Astronomia \"G. Galilei\", Università di Padova; Padua Quantum Technologies Research Center, Università degli Studi di Padova; INFN, Sezione di Padova", "orcid": "0009-0009-7020-7246"},
+    {"name": "Cataldi, Giovanni", "affiliation": "Dipartimento di Fisica e Astronomia \"G. Galilei\", Università di Padova; Padua Quantum Technologies Research Center, Università degli Studi di Padova; INFN, Sezione di Padova; Max Planck Institute of Quantum Optics; Munich Center for Quantum Science and Technology (MCQST)", "orcid": "0000-0002-9073-8978"},
+    {"name": "Silvi, Pietro", "affiliation": "Dipartimento di Fisica e Astronomia \"G. Galilei\", Università di Padova; Padua Quantum Technologies Research Center, Università degli Studi di Padova; INFN, Sezione di Padova", "orcid": "0000-0001-5279-7064"},
+    {"name": "Montangero, Simone", "affiliation": "Dipartimento di Fisica e Astronomia \"G. Galilei\", Università di Padova; Padua Quantum Technologies Research Center, Università degli Studi di Padova; INFN, Sezione di Padova", "orcid": "0000-0002-8882-2169"}
+  ],
+  "keywords": [
+    "local basis optimization",
+    "reduced density matrix",
+    "tensor networks",
+    "lattice gauge theories",
+    "scalar field theories",
+    "quantum simulation"
+  ],
+  "license": "apache-2.0",
+  "upload_type": "software",
+  "access_right": "open",
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://arxiv.org/abs/2509.17975",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    }
+  ]
+}
